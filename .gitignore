@@ -2,3 +2,4 @@ hotresv_venv/
 mlruns/
 logs/
 Hotel_reservation.egg-info/
+artifacts/
