@@ -27,8 +27,7 @@ It covers **data ingestion, preprocessing, model training, evaluation, CI/CD, Do
 - 🧠 **ML Model Training** with hyperparameter tuning  
 - ⚙️ **Automated Pipelines** for data → train → evaluate → deploy  
 - 🐳 **Dockerized App** for consistent deployment  
-- 🔄 **CI/CD with Jenkins** for automated builds & tests  
-- 📡 **REST API Service** to serve hotel reservation predictions  
+- 🔄 **CI/CD with Jenkins** for automated builds & tests    
 - 📂 **Artifact & Logging Management** for reproducibility  
 
 ---
